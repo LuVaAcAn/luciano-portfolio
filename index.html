@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luciano — Portafolio</title>
+<meta name="description" content="Enlaces de Luciano: The Standard, Grutexpa, proyecto literario e ilustración.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader" class="loader-overlay">
+    <div class="spinner"></div>
+  </div>
+
+  <div class="page">
+    <header class="hero">
+      <h1 class="name reveal">Luciano V. Achin Angeles</h1>
+      <p class="tagline reveal">Computer Science | Diseño Web | IA</p>
+      
+      <!-- REDES SOCIALES BAJO EL NOMBRE -->
+      <div class="social-links reveal">
+        <a class="pill" href="https://www.linkedin.com/in/luvaacan/" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <span>LinkedIn</span>
+        </a>
+
+        <button class="pill" type="button" data-copy="luciano.achinangeles@gmail.com" data-label="Correo">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Correo</span>
+        </button>
+
+        <a class="pill" href="https://wa.me/51923871672" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="bento">
+
+      <div class="card card-img reveal">
+        <div class="card-media">
+          <img src="assets/qihywbfviyqhoruh12p79h71923t1862t31278126370125716280.webp" alt="The Standard" loading="lazy">
+        </div>
+        <div class="card-scrim"></div>
+        <div class="card-body">
+          <span data-text="Marca" class="tag">Marca</span>
+          <h2 data-text="The Standard">The Standard</h2>
+          <p data-text="Automatizaciones para tu empresa">Automatizaciones para tu empresa.</p>
+          <div class="card-actions">
+            <span class="chip" data-link="https://www.instagram.com/thestandard.pe/">
+              <i class="fa-brands fa-instagram"></i>
+              Instagram
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-img reveal">
+        <div class="card-media">
+          <img src="assets/672681278_122100811976732832_846116590673126735_n.webp" alt="Grutexpa" loading="lazy">
+        </div>
+        <div class="card-scrim"></div>
+        <div class="card-body">
+          <span data-text="Empresa" class="tag">Empresa</span>
+          <h2 data-text="Grutexpa">Grutexpa</h2>
+          <p data-text="Merchandising B2B. Polos, totebags, neceseres, gorras, ¡y muchos más!">Merchandising B2B. Polos, totebags, neceseres, gorras, ¡y muchos más!</p>
+          <div class="card-actions">
+            <span class="chip" data-link="https://grutexpa.com/">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              Sitio web
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-img reveal">
+        <div class="card-media">
+          <img src="assets/8498646515631468471351671621546874234354964321.jpg" alt="Escritura" loading="lazy">
+        </div>
+        <div class="card-scrim"></div>
+        <div class="card-body">
+          <span data-text="Literatura" class="tag">Literatura</span>
+          <h2 data-text="Escritura">Escritura</h2>
+          <div class="card-actions">
+            <span class="chip" data-link="https://www.instagram.com/lvachinangeles/">
+              <i class="fa-solid fa-book-open"></i>
+              Leer textos
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-img reveal">
+        <div class="card-media">
+          <img src="/assets/482123006_18316029715203640_9024797888426383343_n.webp" alt="Ilustración" loading="lazy">
+        </div>
+        <div class="card-scrim"></div>
+        <div class="card-body">
+          <span data-text="Ilustración" class="tag">Ilustración</span>
+          <h2 data-text="OC, Fanarts">OC, Fanarts</h2>
+          <div class="card-actions">
+            <span class="chip" data-link="https://www.instagram.com/luva_acan">
+              <i class="fa-solid fa-palette"></i>
+              Ver galería
+            </span>
+          </div>
+        </div>
+      </div>
+
+
+    </main>
+
+    <footer class="contact reveal">
+      <p class="foot-note">© <span id="year"></span> Luciano Valentino Achin Angeles.</p>
+    </footer>
+
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
